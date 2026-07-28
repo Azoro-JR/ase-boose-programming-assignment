@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BOOSEIde", "BOOSEIde.csproj", "{60DB030F-57F3-4545-B6E0-0D342071073D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BOOSEIdeTests", "..\BOOSEIdeTests\BOOSEIdeTests.csproj", "{2B712A6B-EE7B-4E55-9958-A9695DD08D41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60DB030F-57F3-4545-B6E0-0D342071073D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60DB030F-57F3-4545-B6E0-0D342071073D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60DB030F-57F3-4545-B6E0-0D342071073D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60DB030F-57F3-4545-B6E0-0D342071073D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B712A6B-EE7B-4E55-9958-A9695DD08D41}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B712A6B-EE7B-4E55-9958-A9695DD08D41}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B712A6B-EE7B-4E55-9958-A9695DD08D41}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B712A6B-EE7B-4E55-9958-A9695DD08D41}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0CE3D389-0544-4E1E-900E-D7C788269831}
+	EndGlobalSection
+EndGlobal
